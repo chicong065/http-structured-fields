@@ -1,0 +1,8 @@
+node_modules/
+dist/
+dist-shaken/
+coverage/
+.DS_Store
+*.log
+test/fixtures/httpwg/*
+!test/fixtures/httpwg/.gitkeep
